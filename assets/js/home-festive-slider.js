@@ -12,7 +12,7 @@
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const button = document.querySelector('.home-festive-pause');
   let looping = true;
-  let paused = false, width = group.getBoundingClientRect().width;
+  let paused = false, isHovered = false, width = group.getBoundingClientRect().width;
   let offset = 0, previousTime = 0, pointer = null, moved = false, suppressClick = false;
   let wheelActiveUntil = 0, wheelPending = 0, autoplaySpeed = 0;
   let inertia = 0;
@@ -39,7 +39,7 @@
       offset += movement;
       render();
     }
-    const running = viewport.dataset.autoscroll !== 'false' && looping && !paused && !pointer && !inertia && time >= wheelActiveUntil && !reduced.matches && !document.hidden;
+    const running = viewport.dataset.autoscroll !== 'false' && looping && !paused && !isHovered && !pointer && !inertia && time >= wheelActiveUntil && !reduced.matches && !document.hidden;
     const targetSpeed = running ? width / 38000 : 0;
     autoplaySpeed += (targetSpeed - autoplaySpeed) * (1 - Math.exp(-elapsed / 180));
     if (running) {
@@ -137,6 +137,36 @@
   viewport.addEventListener('click', event => {
     if (suppressClick) {event.preventDefault(); event.stopPropagation(); suppressClick = false;}
   }, true);
+
+  viewport.addEventListener('mouseenter', () => { isHovered = true; });
+  viewport.addEventListener('mouseleave', () => { isHovered = false; });
+
+  const carouselWrapper = viewport.closest('.cny-carousel-wrapper') || viewport.parentElement;
+  const prevBtn = carouselWrapper?.querySelector('.cny-carousel-arrow--prev') || document.querySelector('.cny-carousel-arrow--prev');
+  const nextBtn = carouselWrapper?.querySelector('.cny-carousel-arrow--next') || document.querySelector('.cny-carousel-arrow--next');
+
+  const getCardStep = () => {
+    const firstCard = group.querySelector('.home-festive-card');
+    return firstCard ? firstCard.getBoundingClientRect().width + 20 : 276;
+  };
+
+  if (nextBtn) {
+    nextBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      wheelPending += getCardStep();
+      wheelActiveUntil = performance.now() + 2000;
+      autoplaySpeed = 0;
+    });
+  }
+  if (prevBtn) {
+    prevBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      wheelPending -= getCardStep();
+      wheelActiveUntil = performance.now() + 2000;
+      autoplaySpeed = 0;
+    });
+  }
+
   button?.addEventListener('click', () => {
     paused = !paused;
     button.setAttribute('aria-pressed', String(paused));

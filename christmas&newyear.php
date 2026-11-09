@@ -164,7 +164,7 @@ $christmasTrips = array_map(static fn($slug) => $festiveBySlug[$slug],
 
   <main class="cny cny-page festive-packages" id="top">
     <section class="festive-hero" aria-labelledby="festive-title">
-      <img class="festive-hero__image" src="assets/img/roamers-festive-premium.png" alt="Snowy mountains framed by festive pine branches and ornaments" fetchpriority="high">
+      <img class="festive-hero__image" src="assets/img/christmas-new-year-banner.webp" alt="Snowy mountains framed by festive pine branches and ornaments" fetchpriority="high">
       <div class="festive-hero__content">
         <p class="festive-kicker">ROAMERS · YEAR-END ESCAPES</p>
         <h1 id="festive-title">Christmas &amp; New Year Packages</h1>

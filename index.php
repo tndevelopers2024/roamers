@@ -34,6 +34,7 @@
         integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/responsive.css">
     <link rel="stylesheet" href="assets/css/color.css">
@@ -3104,7 +3105,8 @@
                         display: flex;
                         justify-content: center;
                         margin-bottom: 0px !important;
-                        margin-top: 0px;
+                        margin-top: 10px;
+                        padding-bottom: 50px;
                         position: relative;
                         z-index: 5;
                     }
@@ -3124,8 +3126,9 @@
                     /* Mobile Responsive Styles */
                     @media (max-width: 600px) {
                         .view-more-container {
-                            margin-top: 0px;
-                            margin-bottom: 20px !important;
+                            margin-top: 5px;
+                            margin-bottom: 0px !important;
+                            padding-bottom: 30px;
                         }
 
                         .view-more-btn {
@@ -3465,72 +3468,120 @@
             <div class="cny-shell cny-shell--wide">
                 <div class="cny-head cny-head--center">
                     <div class="cny-head__text">
-                        <h2 class="cny-h2" id="home-cny-title"><span class="home-festive-heading-christmas">Christmas</span> <span class="home-festive-heading-amp">&amp;</span><br><span class="home-festive-heading-newyear" style="white-space: nowrap;">New Year</span></h2>
+                        <div class="cny-eyebrow-badge">
+                            <svg class="cny-badge-icon" width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 0l2.8 9.2L24 12l-9.2 2.8L12 24l-2.8-9.2L0 12l9.2-2.8z"/>
+                            </svg>
+                            <span>EXCLUSIVE HOLIDAY DEPARTURES</span>
+                            <svg class="cny-badge-icon" width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 0l2.8 9.2L24 12l-9.2 2.8L12 24l-2.8-9.2L0 12l9.2-2.8z"/>
+                            </svg>
+                        </div>
+                        <h2 class="cny-h2" id="home-cny-title">
+                            <span class="home-festive-heading-christmas">Christmas</span>
+                            <span class="home-festive-heading-amp">&amp;</span>
+                            <span class="home-festive-heading-newyear">New Year</span>
+                        </h2>
+                        <div class="cny-heading-separator" aria-hidden="true">
+                            <span class="cny-sep-line"></span>
+                            <span class="cny-sep-star">✦</span>
+                            <span class="cny-sep-line"></span>
+                        </div>
+                        <p class="cny-subheading">Celebrate the season of wonder with curated festive journeys across snowy Himalayan passes, island shores &amp; misty valleys.</p>
                     </div>
                 </div>
 
-                <div class="home-festive-marquee" aria-label="Festive trips">
-                    <div class="home-festive-marquee__track">
-                    <div class="home-festive-marquee__group">
-                    <?php
-                    $homeFeatured = ['spiti', 'tawang', 'manali', 'kerala', 'ooty', 'meghalaya', 'chikkamagaluru', 'andaman'];
-                    $homeBySlug = [];
-                    foreach ($christmasTrips as $ct) { $homeBySlug[$ct['slug']] = $ct; }
-                    $homeBySlug['tawang'] = [
-                        'title' => 'Tawang', 'url' => 'tawang-christmas&newyear.php',
-                        'img' => 'assets/img/tawang/home-festive-card.avif', 'alt' => 'Tawang with Sangti Valley',
-                        'duration' => '7D / 6N', 'dates' => 'Dec 20, 27', 'exLabel' => 'Ex: Guwahati',
-                        'price' => '₹24,990', 'newyear' => true,
-                    ];
-                    $homeBySlug['manali'] = [
-                        'title' => 'Manali', 'url' => 'manali.php',
-                        'img' => 'assets/img/manali-winter-festive-card.webp', 'alt' => 'Snowy Himalayan peaks and pine forest with a wooden cabin near Manali',
-                        'duration' => '', 'dates' => '', 'exLabel' => '',
-                        'price' => 'Enquire', 'newyear' => true,
-                    ];
-                    $homeTitles = ['spiti' => 'Spiti', 'tawang' => 'Tawang', 'manali' => 'Manali', 'kerala' => 'Kerala', 'ooty' => 'Ooty', 'meghalaya' => 'Meghalaya', 'chikkamagaluru' => 'Chikmagalur', 'andaman' => 'Andaman'];
-                    // Demo values for the homepage preview only.
-                    $homeDemoDetails = [
-                        'spiti' => ['7D / 6N', 'Dec 24, 29', 'Ex: Delhi', '₹24,990'],
-                        'tawang' => ['7D / 6N', 'Dec 20, 27', 'Ex: Guwahati', '₹24,990'],
-                        'manali' => ['5D / 4N', 'Dec 24, 30', 'Ex: Delhi', '₹14,990'],
-                        'kerala' => ['5D / 4N', 'Dec 24, 29', 'Ex: Kochi', '₹16,990'],
-                        'ooty' => ['3D / 2N', 'Dec 24, 30', 'Ex: Chennai', '₹8,990'],
-                        'meghalaya' => ['6D / 5N', 'Dec 20, 27', 'Ex: Guwahati', '₹24,990'],
-                        'chikkamagaluru' => ['3D / 2N', 'Dec 24, 29', 'Ex: Bangalore', '₹9,490'],
-                        'andaman' => ['6D / 5N', 'Dec 24, 29', 'Ex: Port Blair', '₹29,990'],
-                    ];
-                    ob_start();
-                    foreach ($homeFeatured as $slug) {
-                        if (!isset($homeBySlug[$slug])) { continue; }
-                        $trip = $homeBySlug[$slug];
-                        $trip['title'] = $homeTitles[$slug];
-                        [$trip['duration'], $trip['dates'], $trip['exLabel'], $trip['price']] = $homeDemoDetails[$slug];
-                        if ($slug === 'spiti') {
-                            $trip['img'] = 'assets/img/spiti-home-festive-card.avif';
-                            $trip['alt'] = 'Spiti Valley';
-                        }
-                        if ($slug === 'kerala') {
-                            $trip['title'] = 'Kerala';
-                        }
-                        if ($slug === 'andaman') {
-                            $trip['img'] = 'assets/img/andaman/home-festive-card-2.avif';
-                            $trip['alt'] = 'Andaman Islands';
-                        }
-                        ?>
-                        <?php $photoFilterData = ''; $photoPrefix = ''; require __DIR__ . '/includes/festive-photo-card.php'; ?>
+                <div class="cny-carousel-wrapper" aria-label="Festive trips carousel">
+                    <button class="cny-carousel-arrow cny-carousel-arrow--prev" type="button" aria-label="Previous trip packages">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+                    <div class="home-festive-marquee" aria-label="Festive trips" tabindex="0">
+                        <div class="home-festive-marquee__track">
+                        <div class="home-festive-marquee__group">
                         <?php
-                    }
-                    $homeFestiveCards = ob_get_clean();
-                    echo $homeFestiveCards;
-                    ?>
+                        $homeFeatured = ['spiti', 'tawang', 'manali', 'kerala', 'ooty', 'meghalaya', 'chikkamagaluru', 'andaman'];
+                        $homeBySlug = [];
+                        foreach ($christmasTrips as $ct) { $homeBySlug[$ct['slug']] = $ct; }
+                        $homeBySlug['tawang'] = [
+                            'title' => 'Tawang', 'url' => 'tawang-christmas&newyear.php',
+                            'img' => 'assets/img/tawang/home-festive-card.avif', 'alt' => 'Tawang with Sangti Valley',
+                            'duration' => '7D / 6N', 'dates' => 'Dec 20, 27', 'exLabel' => 'Ex: Guwahati',
+                            'price' => '₹24,990', 'newyear' => true,
+                        ];
+                        $homeBySlug['manali'] = [
+                            'title' => 'Manali', 'url' => 'manali.php',
+                            'img' => 'assets/img/manali-winter-festive-card.webp', 'alt' => 'Snowy Himalayan peaks and pine forest with a wooden cabin near Manali',
+                            'duration' => '', 'dates' => '', 'exLabel' => '',
+                            'price' => 'Enquire', 'newyear' => true,
+                        ];
+                        $homeTitles = ['spiti' => 'Spiti', 'tawang' => 'Tawang', 'manali' => 'Manali', 'kerala' => 'Kerala', 'ooty' => 'Ooty', 'meghalaya' => 'Meghalaya', 'chikkamagaluru' => 'Chikmagalur', 'andaman' => 'Andaman'];
+                        // Demo values for the homepage preview only.
+                        $homeDemoDetails = [
+                            'spiti' => ['7D / 6N', 'Dec 24, 29', 'Ex: Delhi', '₹24,990'],
+                            'tawang' => ['7D / 6N', 'Dec 20, 27', 'Ex: Guwahati', '₹24,990'],
+                            'manali' => ['5D / 4N', 'Dec 24, 30', 'Ex: Delhi', '₹14,990'],
+                            'kerala' => ['5D / 4N', 'Dec 24, 29', 'Ex: Kochi', '₹16,990'],
+                            'ooty' => ['3D / 2N', 'Dec 24, 30', 'Ex: Chennai', '₹8,990'],
+                            'meghalaya' => ['6D / 5N', 'Dec 20, 27', 'Ex: Guwahati', '₹24,990'],
+                            'chikkamagaluru' => ['3D / 2N', 'Dec 24, 29', 'Ex: Bangalore', '₹9,490'],
+                            'andaman' => ['6D / 5N', 'Dec 24, 29', 'Ex: Port Blair', '₹29,990'],
+                        ];
+                        ob_start();
+                        foreach ($homeFeatured as $slug) {
+                            if (!isset($homeBySlug[$slug])) { continue; }
+                            $trip = $homeBySlug[$slug];
+                            $trip['title'] = $homeTitles[$slug];
+                            [$trip['duration'], $trip['dates'], $trip['exLabel'], $trip['price']] = $homeDemoDetails[$slug];
+                            if ($slug === 'spiti') {
+                                $trip['img'] = 'assets/img/spiti-home-festive-card.avif';
+                                $trip['alt'] = 'Spiti Valley Winter Expedition';
+                            }
+                            if ($slug === 'kerala') {
+                                $trip['title'] = 'Kerala';
+                                $trip['img'] = 'assets/img/Kerala/Kerala-photos.jpg';
+                                $trip['alt'] = 'Kerala Backwaters & Houseboat';
+                            }
+                            if ($slug === 'ooty') {
+                                $trip['img'] = 'assets/img/Ooty/1-min.jpg';
+                                $trip['alt'] = 'Ooty Rolling Tea Estates';
+                            }
+                            if ($slug === 'meghalaya') {
+                                $trip['img'] = 'assets/img/meghalaya/meghalaya-gallery-02.avif';
+                                $trip['alt'] = 'Meghalaya Living Root Bridge';
+                            }
+                            if ($slug === 'chikkamagaluru') {
+                                $trip['img'] = 'assets/img/chikmangalur/Media/hills.jpg';
+                                $trip['alt'] = 'Chikmagalur Peaks and Trails';
+                            }
+                            if ($slug === 'andaman') {
+                                $trip['img'] = 'assets/img/andaman/home-festive-card-2.avif';
+                                $trip['alt'] = 'Andaman Islands Beach';
+                            }
+                            ?>
+                            <?php $photoFilterData = ''; $photoPrefix = ''; require __DIR__ . '/includes/festive-photo-card.php'; ?>
+                            <?php
+                        }
+                        $homeFestiveCards = ob_get_clean();
+                        echo $homeFestiveCards;
+                        ?>
+                        </div>
+                        </div>
                     </div>
-                    </div>
+                    <button class="cny-carousel-arrow cny-carousel-arrow--next" type="button" aria-label="Next trip packages">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
                 </div>
                 <div class="cny-teaser__foot">
-                    <a class="cny-btn cny-btn--primary" href="christmas&amp;newyear.php">
-                        <?php cny_i('gift'); ?>Explore all Christmas &amp; New Year trips
-                        <?php cny_i('arrow-right'); ?>
+                    <a class="cny-btn cny-btn--festive-cta" href="christmas&amp;newyear.php">
+                        <span class="cny-cta-gift"><?php cny_i('gift'); ?></span>
+                        <span>Explore All Christmas &amp; New Year Trips</span>
+                        <svg class="cny-cta-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
                     </a>
                 </div>
             </div>
