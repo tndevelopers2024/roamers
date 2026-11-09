@@ -2,7 +2,7 @@
   const explorer = document.querySelector('[data-festive-explorer]');
   if (explorer) {
     const tabs = [...explorer.querySelectorAll('[data-destination]')].filter(el => el.tagName === 'BUTTON');
-    const cards = [...explorer.querySelectorAll('.home-festive-marquee__group:not([aria-hidden]) .home-festive-card')];
+    const cards = [...explorer.querySelectorAll('.home-festive-card')];
     tabs.forEach(tab => tab.addEventListener('click', () => {
       let count = 0;
       cards.forEach(card => {
@@ -10,7 +10,6 @@
         card.hidden = !show;
         if (show) count++;
       });
-      explorer.querySelector('.home-festive-marquee__track').dispatchEvent(new Event('festive:filter'));
       tabs.forEach(button => button.setAttribute('aria-pressed', String(button === tab)));
       explorer.querySelector('[data-festive-count]').textContent = `${count} ${count === 1 ? 'package' : 'packages'} to explore`;
     }));
