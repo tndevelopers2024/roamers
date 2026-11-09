@@ -36,7 +36,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $phone,
             'Tawang with Sangti Valley (Christmas & New Year Special)',
             $person_count,
-            'Festive Departure (₹24,000/person)',
+            'Festive Departure (₹24,990/person)',
             'December',
             "Pickup: $pickup | Sharing: $sharing | DOB: $dob | Address: $address1, $city"
         ]);
@@ -66,7 +66,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 <h2 style='margin: 0 0 8px 0; font-size: 24px; font-weight: 700;'>🎅 Tawang with Sangti Valley</h2>
                 <p style='margin: 0; font-size: 15px; opacity: 0.95;'>Christmas &amp; New Year Special Booking (7D/6N)</p>
                 <div style='margin-top: 10px; font-size: 13px; background: rgba(255,255,255,0.25); display: inline-block; padding: 4px 14px; border-radius: 20px;'>
-                    Vehicle: Tempo Traveller &bull; Approx. ₹24,000/- Per Person
+                    Vehicle: Tempo Traveller &bull; Approx. ₹24,990/- Per Person
                 </div>
             </div>
             <div style='padding: 24px; background: #fdfdfd;'>

@@ -580,7 +580,7 @@ include_once('includes/site-config.php');
                 </div>
                 <div>
                   <div class="info-label">Approx Cost / Person</div>
-                  <div class="info-value tawang-price"><span style="color:#4ec0db;">₹24,000/-</span></div>
+                  <div class="info-value tawang-christmas-new-year"><span style="color:#4ec0db;">₹24,990/-</span></div>
                 </div>
               </div>
             </div>
@@ -652,7 +652,7 @@ include_once('includes/site-config.php');
             <div class="col mt-4">
               <a href="tawang-christmas&newyear-enquiry-form.php" class="get-iti-btn"
                 style="width: 100%; border-radius: 10px;">
-                Check Dates &amp; Book (₹24,000/-) <i class="fa-solid fa-arrow-right ms-1"></i>
+                Check Dates &amp; Book (₹24,990/-) <i class="fa-solid fa-arrow-right ms-1"></i>
               </a>
             </div>
           </div>
@@ -728,7 +728,7 @@ include_once('includes/site-config.php');
               <div class="mt-3 d-flex flex-wrap gap-2">
                 <span class="vehicle-spec-badge"><i class="fa-solid fa-van-shuttle"></i> Vehicle: Tempo Traveller</span>
                 <span class="vehicle-spec-badge"><i class="fa-solid fa-users"></i> Guests: 7 Adults Group</span>
-                <span class="vehicle-spec-badge"><i class="fa-solid fa-tag"></i> Approx: ₹24,000/- Per Person</span>
+                <span class="vehicle-spec-badge"><i class="fa-solid fa-tag"></i> Approx: ₹24,990/- Per Person</span>
               </div>
             </div>
           </div>
@@ -1063,9 +1063,9 @@ include_once('includes/site-config.php');
                     <h3 style="text-align: center; margin-bottom: 20px;">Starting Price</h3>
                     <h5 class="special-offer">
                       <span class="old-price">
-                        <strike>₹ 28,000/-</strike>
+                        <strike>₹ 27,990/-</strike>
                       </span>
-                      <span class="new-price">₹24,000 /-</span>
+                      <span class="new-price">₹24,990 /-</span>
                     </h5>
 
                     <p>perfect for group adventures and shared <br> memories.</p>
@@ -1242,7 +1242,7 @@ include_once('includes/site-config.php');
                 <div class="accordion-body bg-white px-4 py-3">
                   <p style="font-size: 0.9rem; margin-bottom: 0;">
                     Yes! While this itinerary is optimized for a 7-adult group in a private Tempo Traveller at approx
-                    ₹24,000/- per person, solo travelers and smaller groups can join scheduled festive batches. You will
+                    ₹24,990/- per person, solo travelers and smaller groups can join scheduled festive batches. You will
                     travel with verified, like-minded travelers.
                   </p>
                 </div>
@@ -1279,7 +1279,7 @@ include_once('includes/site-config.php');
     <div class="bottom-bar-content">
       <div class="price-box">
         <span class="label">Approx. / Person</span>
-        <div class="price-amount">₹24,000/-</div>
+        <div class="price-amount">₹24,990/-</div>
         <span class="per-person">7 Adults &bull; Tempo Traveller</span>
       </div>
       <a href="tawang-christmas&newyear-enquiry-form.php" class="btn-book">

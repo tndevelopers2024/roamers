@@ -4,6 +4,7 @@
  */
 const tripPrices = {
   ".tawang-price": "₹19,990",
+  ".tawang-christmas-new-year": "₹24,990",
   ".wayanad-price": "₹7,990",
   ".munnar-price": "₹8,499",
   ".ooty-price": "₹7,299",
@@ -18,7 +19,7 @@ const tripPrices = {
   ".pondi-price": "₹4,990",
   ".goa-price": "₹8,490",
   ".meghalaya-price": "₹19,990",
-  ".meghalaya-christmas-new-year": "₹21,990",
+  ".meghalaya-christmas-new-year": "₹24,990",
   ".kodaikanal-price": "₹7,990",
   ".kodaikanal1-price": "₹8,990",
   ".kedar-price": "₹8,990",

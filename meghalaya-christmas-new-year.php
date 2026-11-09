@@ -313,7 +313,7 @@
                 </div>
                 <div>
                   <div class="info-label">Starting Price</div>
-                  <div class="info-value meghalaya-price"><span>/-</span></div>
+                  <div class="info-value meghalaya-christmas-new-year"><span>/-</span></div>
                 </div>
               </div>
             </div>
@@ -887,7 +887,7 @@
                     <h3 style="text-align: center; margin-bottom: 20px;">Starting Price</h3>
                     <h5 class="special-offer">
                       <span class="old-price">
-                        <strike>₹ 25,000/-</strike>
+                        <strike>₹ 27,990/-</strike>
                       </span>
                       <span class="meghalaya-christmas-new-year new-price"></span><span class="new-price">/-</span>
                     </h5>

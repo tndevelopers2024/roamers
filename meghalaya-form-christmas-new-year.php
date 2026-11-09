@@ -1279,7 +1279,7 @@ session_start();
 
           const startingPriceElem = document.getElementById("starting-price");
           if (startingPriceElem) {
-            startingPriceElem.textContent = `Starting Price: ₹21,990/- `;
+            startingPriceElem.textContent = `Starting Price: ₹24,990/- `;
           } else {
             console.warn("Element with id 'starting-price' not found.");
           }
@@ -1785,9 +1785,9 @@ session_start();
           // Set amount using if statements
           let perPersonAmount = 0;
           if (sharing === "Triple Sharing") {
-            perPersonAmount = 21990;
+            perPersonAmount = 24990;
           } else if (sharing === "Double Sharing") {
-            perPersonAmount = 23990;
+            perPersonAmount = 26990;
           }
 
 

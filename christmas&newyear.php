@@ -5,8 +5,8 @@ $festiveBySlug = array_column($christmasTrips, null, 'slug');
 $festiveBySlug['tawang'] = [
     'slug' => 'tawang', 'title' => 'Tawang with Sangti Valley', 'url' => 'tawang-christmas&newyear.php',
     'img' => 'assets/img/tawang/home-festive-card.avif', 'alt' => 'Tawang with Sangti Valley',
-    'duration' => '7D / 6N', 'dates' => 'Dec 24, 28', 'exLabel' => 'Ex: Guwahati',
-    'price' => '₹24,000', 'newyear' => true,
+    'duration' => '7D / 6N', 'dates' => 'Dec 20, 27', 'exLabel' => 'Ex: Guwahati',
+    'price' => '₹24,990', 'newyear' => true,
     'blurb' => 'Cross Sela Pass (13,700 ft), explore Bumla Pass, Madhuri Lake and riverside stays in Sangti Valley.',
     'locations' => 'Guwahati, Bhalukpong, Dirang, Tawang, Sangti Valley, Tezpur',
     'types' => ['mountain', 'roadtrip'], 'moods' => ['mountains', 'roadtrip'],

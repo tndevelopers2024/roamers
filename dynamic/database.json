@@ -1053,37 +1053,31 @@
   },
   "meghalaya-christmas-new-year": {
     "December": [
-      {
-        "date": "20 Dec - 25 Dec",
-        "status": "Christmas ",
-        "statusColor": "red",
-        "price": "₹21,990/-"
-      },
-      {
-        "date": "23 Dec - 28 Jan",
-        "status": "Christmas",
-        "statusColor": "red",
-        "price": "₹21,990/-"
-      },
-      {
-        "date": "28 Dec - 02 Jan",
-        "status": "New Year ",
-        "statusColor": "red",
-        "price": "₹21,990/-"
-      }
+       {
+        "date": "20 Dec - 26 Dec",
+        "status": "Christmas",
+        "statusColor": "red",
+        "price": "₹24,990/-"
+      },
+      {
+        "date": "27 Dec - 02 Jan",
+        "status": "New Year",
+        "statusColor": "red",
+        "price": "₹24,990/-"
+      }
     ],
     "costing": {
-      "startingPrice": "₹21,990/-",
+      "startingPrice": "₹24,990/-",
       "prices": [
         {
           "sharing": "Triple Sharing",
-          "offer": "₹21,990/-",
-          "mrp": "₹25,990/-"
+          "offer": "₹24,990/-",
+          "mrp": "₹27,990/-"
         },
         {
           "sharing": "Double Sharing",
-          "offer": "₹23,990/-",
-          "mrp": "₹27,990/-"
+          "offer": "₹26,990/-",
+          "mrp": "₹29,990/-"
         }
       ]
     }
@@ -1946,30 +1940,30 @@
   "tawang-christmas-new-year": {
     "December": [
       {
-        "date": "24 Dec - 30 Dec",
+        "date": "20 Dec - 26 Dec",
         "status": "Christmas Special",
         "statusColor": "red",
-        "price": "₹24,000/-"
+        "price": "₹24,990/-"
       },
       {
-        "date": "28 Dec - 03 Jan",
+        "date": "27 Dec - 02 Jan",
         "status": "Christmas Special",
         "statusColor": "red",
-        "price": "₹24,000/-"
+        "price": "₹24,990/-"
       }
     ],
     "costing": {
-      "startingPrice": "₹24,000/-",
+      "startingPrice": "₹24,990/-",
       "prices": [
         {
-          "sharing": "Tempo Traveller (7 Adults)",
-          "guwahati": "₹24,000/-",
-          "chennai": "₹24,000/-"
+          "sharing": "Triple Sharing",
+          "offer": "₹24,990/-",
+          "mrp": "₹27,990/-"
         },
         {
           "sharing": "Double Sharing",
-          "guwahati": "₹26,500/-",
-          "chennai": "₹26,500/-"
+          "offer": "₹26,990/-",
+          "mrp": "₹29,990/-"
         }
       ]
     }

@@ -3479,8 +3479,8 @@
                     $homeBySlug['tawang'] = [
                         'title' => 'Tawang', 'url' => 'tawang-christmas&newyear.php',
                         'img' => 'assets/img/tawang/home-festive-card.avif', 'alt' => 'Tawang with Sangti Valley',
-                        'duration' => '7D / 6N', 'dates' => 'Dec 24, 28', 'exLabel' => 'Ex: Guwahati',
-                        'price' => '₹24,000', 'newyear' => true,
+                        'duration' => '7D / 6N', 'dates' => 'Dec 20, 27', 'exLabel' => 'Ex: Guwahati',
+                        'price' => '₹24,990', 'newyear' => true,
                     ];
                     $homeBySlug['manali'] = [
                         'title' => 'Manali', 'url' => 'manali.php',
@@ -3492,11 +3492,11 @@
                     // Demo values for the homepage preview only.
                     $homeDemoDetails = [
                         'spiti' => ['7D / 6N', 'Dec 24, 29', 'Ex: Delhi', '₹24,990'],
-                        'tawang' => ['7D / 6N', 'Dec 24, 28', 'Ex: Guwahati', '₹24,000'],
+                        'tawang' => ['7D / 6N', 'Dec 20, 27', 'Ex: Guwahati', '₹24,990'],
                         'manali' => ['5D / 4N', 'Dec 24, 30', 'Ex: Delhi', '₹14,990'],
                         'kerala' => ['5D / 4N', 'Dec 24, 29', 'Ex: Kochi', '₹16,990'],
                         'ooty' => ['3D / 2N', 'Dec 24, 30', 'Ex: Chennai', '₹8,990'],
-                        'meghalaya' => ['6D / 5N', 'Dec 23, 28', 'Ex: Guwahati', '₹21,990'],
+                        'meghalaya' => ['6D / 5N', 'Dec 20, 27', 'Ex: Guwahati', '₹24,990'],
                         'chikkamagaluru' => ['3D / 2N', 'Dec 24, 29', 'Ex: Bangalore', '₹9,490'],
                         'andaman' => ['6D / 5N', 'Dec 24, 29', 'Ex: Port Blair', '₹29,990'],
                     ];

@@ -967,7 +967,7 @@ session_start();
         <span class="badge bg-danger text-white mb-2 px-3 py-1 rounded-pill" style="font-size: 13px; display: inline-block;">🎅 Christmas &amp; New Year Special</span>
         <h1 class="booking-form-head" style="margin-top: 10px !important;">
             Tawang with Sangti Valley</h1>
-        <p class="text-muted" style="font-size: 15px; margin-top: 6px;">7 Days / 6 Nights &bull; Tempo Traveller &bull; Approx. ₹24,000/- Per Person</p>
+        <p class="text-muted" style="font-size: 15px; margin-top: 6px;">7 Days / 6 Nights &bull; Tempo Traveller &bull; Approx. ₹24,990/- Per Person</p>
     </div>
 
     <section class="">
@@ -1066,11 +1066,11 @@ session_start();
                                                 <div class="col">
                                                     <span class="span mt-5">Sharing / Plan</span>
                                                     <div class="radio-item"><input name="sharing" id="radio5"
-                                                            type="radio" value="Tempo Traveller (7 Adults)" checked><label
-                                                            for="radio5">Tempo Traveller (7 Adults - ₹24,000/-)</label></div>
+                                                            type="radio" value="Triple Sharing" checked><label
+                                                            for="radio5">Triple Sharing (₹24,990/-)</label></div>
                                                     <div class="radio-item"><input name="sharing" id="radio4"
                                                             type="radio" value="Double Sharing"><label
-                                                            for="radio4">Double Sharing (₹26,500/-)</label></div>
+                                                            for="radio4">Double Sharing (₹26,990/-)</label></div>
                                                 </div>
                                             </div>
                                             <div class="row">
@@ -1167,8 +1167,7 @@ session_start();
                                         <thead>
                                             <tr>
                                                 <th scope="col" style="font-size: 11px;">Plan / Sharing</th>
-                                                <th scope="col" style="font-size: 11px;">Guwahati</th>
-                                                <th scope="col" style="font-size: 11px;">Chennai</th>
+                                                <th scope="col" style="font-size: 11px;">Price (Per Person)</th>
                                             </tr>
                                         </thead>
                                         <tbody id="costing-table-body-standard">
@@ -1231,8 +1230,7 @@ session_start();
                         locationData.costing.prices.forEach(price => {
                             rows += `<tr>
                                 <td>${price.sharing || "N/A"}</td>
-                                <td>${price.guwahati || "N/A"}</td>
-                                <td>${price.chennai || "N/A"}</td>
+                                <td>${price.offer || "N/A"} <strike style="margin-left:30px; color:#a3a3a3;"> ${price.mrp || "N/A"}</strike></td>
                             </tr>`;
                         });
                         tableStandard.innerHTML = rows;
@@ -1570,19 +1568,7 @@ session_start();
 
                     // Set amount using if statements
                     let perPersonAmount = 0;
-                    if (packageChoice === "Standard") {
-                        if (pickup === "Chennai") {
-                            perPersonAmount = sharing === "Triple Sharing" ? 21990 : 23990;
-                        } else {
-                            perPersonAmount = sharing === "Triple Sharing" ? 19990 : 21990;
-                        }
-                    } else if (packageChoice === "With Kaziranga") {
-                        if (pickup === "Chennai") {
-                            perPersonAmount = sharing === "Triple Sharing" ? 24500 : 26500;
-                        } else {
-                            perPersonAmount = sharing === "Triple Sharing" ? 22500 : 24500;
-                        }
-                    }
+                    perPersonAmount = sharing === "Triple Sharing" ? 24990 : 26990;
 
                     const formData = {
                         travelDate,

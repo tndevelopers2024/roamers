@@ -18,7 +18,7 @@ include_once('includes/site-config.php');
     <meta property="og:site_name" content="Roamers">
     <meta property="og:url" content="https://roamers.in/tawang-christmas&newyear-enquiry-form.php">
     <meta property="og:title" content="Roamers - Tawang Christmas &amp; New Year: Plan Your Trip">
-    <meta property="og:description" content="Ring in Christmas &amp; New Year in Tawang and Sangti Valley with Roamers. 7D/6N Tempo Traveller journey with approx. ₹24,000/- per person.">
+    <meta property="og:description" content="Ring in Christmas &amp; New Year in Tawang and Sangti Valley with Roamers. 7D/6N Tempo Traveller journey with approx. ₹24,990/- per person.">
     <meta property="og:image" content="https://roamers.in/assets/img/tawang/home-festive-card.avif">
 
     <link rel="canonical" href="https://roamers.in/tawang-christmas&newyear-enquiry-form.php">
