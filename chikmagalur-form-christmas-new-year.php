@@ -313,15 +313,6 @@ session_start();
       }
     }
 
-    @media (min-width: 992px) {
-      .col.order-lg-2 {
-        position: sticky;
-        top: 100px;
-        height: fit-content;
-        z-index: 100;
-      }
-    }
-
     @media (max-width: 576px) {
 
       .costing-table th,
@@ -678,12 +669,6 @@ session_start();
       margin-top: 150px;
       font-weight: 800;
       font-size: 20px;
-    }
-
-    .booking-form-head {
-      margin-top: 150px;
-      font-weight: 800;
-      font-size: 20px;
       /* Mobile default */
     }
 
@@ -1007,12 +992,452 @@ session_start();
 
       }
     }
+
+    /* Page-Scoped Desktop & Zoom Alignment (75% - 150%) */
+    @media (min-width: 992px), (min-width: 769px) and (hover: hover) and (pointer: fine) {
+      body.chikmagalur-xmas-page {
+        min-width: 940px;
+      }
+
+      /* Navigation bar: single horizontal row, centered logo, full visibility */
+      body.chikmagalur-xmas-page #mynav {
+        position: sticky !important;
+        top: 0 !important;
+        width: 100%;
+        height: 70px;
+        padding: 0 !important;
+        display: flex;
+        align-items: center;
+        z-index: 1000;
+      }
+
+      body.chikmagalur-xmas-page #mynav.scrolled {
+        padding: 0 !important;
+      }
+
+      body.chikmagalur-xmas-page #mynav::before {
+        display: block;
+      }
+
+      body.chikmagalur-xmas-page #mynav > .container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: nowrap;
+        max-width: 1400px !important;
+        width: 100% !important;
+        padding-left: clamp(10px, 1.2vw, 16px);
+        padding-right: clamp(10px, 1.2vw, 16px);
+      }
+
+      body.chikmagalur-xmas-page #mynav .navbar-toggler {
+        display: none !important;
+      }
+
+      body.chikmagalur-xmas-page #mynav .navbar-collapse {
+        display: flex !important;
+        flex-basis: auto !important;
+        background: transparent !important;
+      }
+
+      body.chikmagalur-xmas-page #mynav > .container > .navbar-collapse:first-child {
+        flex: 1 1 0 !important;
+        min-width: 0;
+        justify-content: flex-end !important;
+        padding-right: clamp(12px, 3vw, 48px);
+      }
+
+      body.chikmagalur-xmas-page #mynav > .container > .navbar-collapse.animated-mobile-menu {
+        flex: 1 1 0 !important;
+        min-width: 0;
+        justify-content: flex-start !important;
+        align-items: center !important;
+        padding-left: clamp(10px, 2vw, 32px);
+      }
+
+      body.chikmagalur-xmas-page #mynav .navbar-brand {
+        flex: 0 0 100px;
+        width: 100px;
+        margin: 0 !important;
+        padding: 0;
+      }
+
+      body.chikmagalur-xmas-page #mynav .navbar-brand img.d-none.d-md-block {
+        display: block !important;
+        width: 80px;
+        height: auto;
+        position: absolute;
+        left: 50% !important;
+        transform: translateX(-50%);
+        top: 5px;
+      }
+
+      body.chikmagalur-xmas-page #mynav.scrolled .navbar-brand img.d-none.d-md-block {
+        width: 60px;
+        top: -5px;
+      }
+
+      body.chikmagalur-xmas-page #mynav .menu-none1 {
+        display: flex !important;
+      }
+
+      body.chikmagalur-xmas-page #mynav .menu-none {
+        display: none !important;
+      }
+
+      body.chikmagalur-xmas-page #mynav .navbar-nav {
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        align-items: center !important;
+        flex: 0 0 auto;
+      }
+
+      body.chikmagalur-xmas-page #mynav .nav-item {
+        padding: 10px clamp(2px, 0.65vw, 10px);
+        flex-shrink: 0;
+      }
+
+      body.chikmagalur-xmas-page #mynav .nav-link {
+        white-space: nowrap !important;
+        font-size: clamp(12px, 0.92vw, 14px);
+        padding: 0.5rem clamp(5px, 1.05vw, 16px) !important;
+      }
+
+      body.chikmagalur-xmas-page #mynav .animated-mobile-menu > div {
+        flex: 1 1 auto !important;
+        min-width: 0;
+        width: auto !important;
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        padding: 0 !important;
+      }
+
+      body.chikmagalur-xmas-page #mynav .header-social-icon {
+        width: auto !important;
+        flex: 0 0 auto;
+        display: flex;
+        align-items: center;
+        white-space: nowrap;
+        margin: 0 0 0 clamp(4px, 0.7vw, 12px) !important;
+        padding: 0 !important;
+      }
+
+      body.chikmagalur-xmas-page #mynav .header-social-icon a > i {
+        margin: 0 clamp(5px, 0.65vw, 10px);
+        font-size: clamp(15px, 1.15vw, 18px);
+      }
+
+      body.chikmagalur-xmas-page #mynav .call-btn {
+        width: auto !important;
+        flex: 0 0 auto;
+        margin: 0 0 0 auto !important;
+        padding: 0 !important;
+        white-space: nowrap;
+      }
+
+      body.chikmagalur-xmas-page #mynav .call-btn a {
+        display: inline-flex;
+        align-items: center;
+        white-space: nowrap;
+        margin-left: clamp(6px, 1.3vw, 20px);
+        padding: clamp(5px, 0.45vw, 7px) clamp(10px, 1vw, 15px);
+        font-size: clamp(12px, 0.92vw, 14px);
+      }
+
+      /* Page title spacing below sticky navbar */
+      body.chikmagalur-xmas-page .booking-form-head {
+        margin-top: 0;
+        padding-top: clamp(90px, 8.5vw, 130px);
+        font-size: clamp(26px, 2.1vw, 32px);
+      }
+
+      /* Main centered container & side-by-side two-column cards */
+      body.chikmagalur-xmas-page section > .container {
+        max-width: 1400px !important;
+        width: 100% !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+      }
+
+      body.chikmagalur-xmas-page #date-form {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        align-items: start;
+        gap: clamp(10px, 1vw, 16px);
+        margin-top: 0 !important;
+        padding-left: clamp(8px, 3.15vw, 48px) !important;
+        padding-right: clamp(8px, 3.15vw, 48px) !important;
+      }
+
+      body.chikmagalur-xmas-page #date-form > .col {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin-top: 0 !important;
+      }
+
+      body.chikmagalur-xmas-page #date-form > .col.order-lg-1 {
+        order: 1 !important;
+        padding: clamp(10px, 1vw, 16px) !important;
+      }
+
+      body.chikmagalur-xmas-page #date-form > .col.order-lg-1 > .p-3 {
+        padding: clamp(10px, 1vw, 16px) !important;
+      }
+
+      body.chikmagalur-xmas-page #date-form > .col.order-lg-2 {
+        order: 2 !important;
+        position: sticky;
+        top: 100px;
+        height: fit-content;
+        z-index: 100;
+        padding: clamp(12px, 1.5vw, 24px) !important;
+      }
+
+      /* Left card: step bar, December dropdown, and single-row date list */
+      body.chikmagalur-xmas-page #container.container {
+        width: 100% !important;
+        max-width: 100% !important;
+      }
+
+      body.chikmagalur-xmas-page .details-box {
+        padding: 10px clamp(16px, 2vw, 30px);
+      }
+
+      body.chikmagalur-xmas-page .price-box .row {
+        display: grid;
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1.15fr);
+        align-items: center;
+        margin: 0 clamp(6px, 1.2vw, 20px);
+        column-gap: clamp(4px, 0.8vw, 12px);
+      }
+
+      body.chikmagalur-xmas-page .price-box .row > .col {
+        width: 100%;
+        padding-left: 4px;
+        padding-right: 4px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        white-space: nowrap;
+      }
+
+      body.chikmagalur-xmas-page .price-box h5 {
+        font-size: clamp(12px, 0.92vw, 14px);
+      }
+
+      body.chikmagalur-xmas-page .price-box p {
+        font-size: clamp(11px, 0.8vw, 12px);
+      }
+
+      body.chikmagalur-xmas-page .price-box .row h5,
+      body.chikmagalur-xmas-page .price-box .row p,
+      body.chikmagalur-xmas-page .price-box .row h4 {
+        white-space: nowrap;
+        margin-bottom: 0 !important;
+      }
+
+      body.chikmagalur-xmas-page .price-box .price-col {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+        flex-wrap: nowrap;
+      }
+
+      body.chikmagalur-xmas-page .price-box .price-col h4 {
+        font-size: clamp(13.5px, 1.05vw, 16px);
+      }
+
+      /* Right card: Costing table and Starting Price */
+      body.chikmagalur-xmas-page #date-form > .col.order-lg-2 > .row {
+        padding-left: clamp(8px, 1.5vw, 24px) !important;
+        padding-right: clamp(8px, 1.5vw, 24px) !important;
+      }
+
+      body.chikmagalur-xmas-page .custom-table {
+        width: 100%;
+        margin-bottom: 0;
+      }
+
+      body.chikmagalur-xmas-page .custom-table th {
+        font-size: clamp(15px, 1.3vw, 20px);
+        padding: clamp(8px, 0.8vw, 12px);
+        white-space: nowrap;
+      }
+
+      body.chikmagalur-xmas-page .custom-table td {
+        font-size: clamp(13.5px, 1.17vw, 18px);
+        padding: clamp(8px, 0.8vw, 12px);
+        white-space: nowrap;
+      }
+
+      body.chikmagalur-xmas-page .custom-table td strike {
+        margin-left: clamp(10px, 1.95vw, 30px) !important;
+        display: inline-block;
+      }
+
+      body.chikmagalur-xmas-page .starting-price {
+        font-size: clamp(18px, 1.45vw, 22px);
+        white-space: nowrap;
+        text-align: center;
+      }
+
+      /* Footer: centered container, balanced columns, no overflow across zoom levels */
+      body.chikmagalur-xmas-page footer.roamers-footer {
+        padding: clamp(24px, 2.4vw, 36px) clamp(14px, 1.8vw, 28px) 0;
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer > .container-fluid {
+        width: 100% !important;
+        max-width: 1400px !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer .f-card {
+        max-width: 1400px !important;
+        width: 100%;
+        padding: clamp(32px, 4.8vw, 74px) clamp(24px, 5vw, 76px) clamp(32px, 5vw, 76px);
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer .d-lg-block {
+        display: block !important;
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer .d-lg-flex {
+        display: flex !important;
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer .d-lg-none {
+        display: none !important;
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer .f-stats-bar {
+        padding: clamp(12px, 1vw, 16px) clamp(14px, 2vw, 32px);
+        margin-bottom: clamp(24px, 2.3vw, 36px);
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer .f-stat {
+        padding: 4px clamp(6px, 1vw, 16px);
+        min-width: 0;
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer .f-stat-num {
+        font-size: clamp(18px, 1.45vw, 22px);
+        white-space: nowrap;
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer .f-stat-label {
+        font-size: clamp(10px, 0.75vw, 11px);
+        white-space: nowrap;
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer .f-card > .row {
+        display: grid;
+        grid-template-columns: minmax(210px, 1.35fr) minmax(115px, 0.85fr) minmax(105px, 0.8fr) minmax(135px, 0.95fr) minmax(205px, 1.25fr);
+        gap: clamp(16px, 2.2vw, 36px);
+        align-items: start;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        --bs-gutter-x: 0;
+        --bs-gutter-y: 0;
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer .f-card > .row > [class*="col-"] {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        margin-top: 0 !important;
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer .f-col-heading {
+        white-space: nowrap;
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer .f-nav-list a {
+        white-space: nowrap;
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer .f-ci-title {
+        white-space: nowrap;
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer .f-ci-detail {
+        font-size: clamp(11px, 0.8vw, 12px);
+        white-space: nowrap;
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer .f-newsletter-strip {
+        gap: clamp(16px, 2vw, 32px);
+        padding: clamp(14px, 1.3vw, 20px) clamp(16px, 1.8vw, 28px);
+        margin-top: clamp(24px, 2.3vw, 36px);
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer .f-newsletter-strip > div {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer .f-nl-form {
+        flex: 0 1 auto;
+        max-width: 100%;
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer .f-nl-input {
+        width: clamp(170px, 16vw, 240px);
+        min-width: 0;
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer .f-bottom {
+        padding: 16px clamp(10px, 1.3vw, 20px);
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer .f-bottom-inner {
+        max-width: 1400px;
+        gap: clamp(8px, 1vw, 16px);
+        justify-content: space-between;
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer .f-copyright {
+        font-size: clamp(10.5px, 0.8vw, 12px);
+        white-space: nowrap;
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer .f-payment-row {
+        gap: clamp(4px, 0.5vw, 8px);
+        flex-wrap: nowrap;
+        white-space: nowrap;
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer .f-pay-label {
+        font-size: clamp(10px, 0.72vw, 11px);
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer .f-pay-badge {
+        font-size: clamp(10px, 0.72vw, 11px);
+        padding: clamp(2px, 0.2vw, 3px) clamp(5px, 0.5vw, 8px);
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer .f-bottom-links {
+        gap: clamp(8px, 1.3vw, 20px);
+        flex-wrap: nowrap;
+        white-space: nowrap;
+      }
+
+      body.chikmagalur-xmas-page footer.roamers-footer .f-bottom-links a {
+        font-size: clamp(10.5px, 0.8vw, 12px);
+      }
+    }
   </style>
 
 </head>
 
 
-<body>
+<body class="chikmagalur-xmas-page">
 
 
   <!--====== Preloader Area End ======-->
@@ -1229,8 +1654,7 @@ session_start();
           </div>
 
         </div>
-    </div>
-    </form>
+      </form>
     </div>
   </section>
 
