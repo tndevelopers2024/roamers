@@ -2182,6 +2182,7 @@
                         background-size: 100% auto !important;
                         background-repeat: no-repeat !important;
                         background-position: top center !important;
+                        background-color: #ddac81 !important;
                         width: 100% !important;
                         max-width: 100%;
                     }
@@ -2210,7 +2211,10 @@
                     .home-row {
                         position: absolute;
                         margin: auto;
-                        bottom: 19px !important;
+                        /* just below the foam line, which scales with screen width */
+                        top: min(calc(120vw - 18px), 500px) !important;
+                        bottom: auto !important;
+                        z-index: 2;
                         left: 8.5%;
                     }
 
@@ -3612,7 +3616,7 @@
                         <div class="event-slider" id="event-slider-august">
 
                             <!-- Event Card 4 -->
-                            <div onclick="window.open('#')" style="cursor: pointer;" class="event-card">
+                            <div class="event-card">
                                 <div class="event-content" style="position: relative;">
                                     <div class="event-image">
                                         <img src="assets/img/event/cards/event-card-11.avif" alt="Pottery WORK SHOP">
@@ -3648,13 +3652,12 @@
                                             </div>
                                         </div>
                                     </div>
-                                    <a href="#" style="color: #4ec0db !important;"
-                                        class="event-view text-decoration-none">Soon !</a>
+                                    <span class="event-view text-decoration-none" style="color: #4ec0db !important; cursor: default;">Soon !</span>
                                 </div>
                             </div>
 
                             <!-- Event Card 1 -->
-                            <div onclick="window.open('events/c&c')" style="cursor: pointer;" class="event-card">
+                            <div class="event-card">
                                 <div class="event-content" style="position: relative;">
                                     <div class="event-image">
                                         <img src="assets/img/event/cards/event-card-14.avif" alt="Pottery WORK SHOP">
@@ -3690,13 +3693,12 @@
                                             </div>
                                         </div>
                                     </div>
-                                    <a href="events/c&c" class="event-view text-decoration-none"
-                                        style="color: #4ec0db !important;">Register</a>
+                                    <span class="event-view text-decoration-none" style="color: #4ec0db !important; cursor: default;">Soon !</span>
                                 </div>
                             </div>
 
                             <!-- Event Card 3 -->
-                            <div onclick="window.open('#')" style="cursor: pointer;" class="event-card">
+                            <div class="event-card">
                                 <div class="event-content" style="position: relative;">
                                     <div class="event-image">
                                         <img src="assets/img/event/cards/event-card-13.avif" alt="Pottery WORK SHOP">
@@ -3732,13 +3734,12 @@
                                             </div>
                                         </div>
                                     </div>
-                                    <a href="#" class="event-view text-decoration-none"
-                                        style="color: #4ec0db !important;">Soon !</a>
+                                    <span class="event-view text-decoration-none" style="color: #4ec0db !important; cursor: default;">Soon !</span>
                                 </div>
                             </div>
 
                             <!-- Event Card 2 -->
-                            <div onclick="window.open('#')" style="cursor: pointer;" class="event-card">
+                            <div class="event-card">
                                 <div class="event-content" style="position: relative;">
                                     <div class="event-image">
                                         <img src="assets/img/event/cards/event-card-12.avif" alt="Pottery WORK SHOP">
@@ -3774,8 +3775,7 @@
                                             </div>
                                         </div>
                                     </div>
-                                    <a href="#" style="color: #4ec0db !important;"
-                                        class="event-view text-decoration-none">Soon !</a>
+                                    <span class="event-view text-decoration-none" style="color: #4ec0db !important; cursor: default;">Soon !</span>
                                 </div>
                             </div>
 

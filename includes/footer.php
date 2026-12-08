@@ -316,78 +316,6 @@
             flex-shrink: 0;
         }
 
-        /* ── Newsletter Strip (desktop only) ── */
-        .f-newsletter-strip {
-            align-items: center;
-            justify-content: space-between;
-            gap: 32px;
-            background: rgba(255, 255, 255, 0.10);
-            border: 1px solid rgba(255, 255, 255, 0.20);
-            border-radius: 16px;
-            padding: 20px 28px;
-            margin-top: 36px;
-        }
-
-        .f-nl-title {
-            font-size: 14.5px;
-            font-weight: 800;
-            color: #fff;
-            margin: 0 0 3px;
-        }
-
-        .f-nl-sub {
-            font-size: 12px;
-            font-weight: 500;
-            color: rgba(255, 255, 255, 0.70);
-            margin: 0;
-        }
-
-        .f-nl-form {
-            display: flex;
-            gap: 8px;
-            flex-shrink: 0;
-        }
-
-        .f-nl-input {
-            background: rgba(255, 255, 255, 0.16);
-            border: 1px solid rgba(255, 255, 255, 0.32);
-            border-radius: 10px;
-            padding: 9px 16px;
-            font-size: 13px;
-            font-weight: 500;
-            color: #fff;
-            outline: none;
-            width: 240px;
-        }
-
-        .f-nl-input::placeholder {
-            color: rgba(255, 255, 255, 0.52);
-        }
-
-        .f-nl-input:focus {
-            border-color: rgba(255, 255, 255, 0.55);
-            background: rgba(255, 255, 255, 0.20);
-        }
-
-        .f-nl-btn {
-            background: #fff;
-            color: #3aafca;
-            border: none;
-            border-radius: 10px;
-            padding: 9px 20px;
-            font-size: 13px;
-            font-weight: 800;
-            cursor: pointer;
-            transition: all 0.2s;
-            white-space: nowrap;
-        }
-
-        .f-nl-btn:hover {
-            background: #f0f9ff;
-            transform: translateY(-1px);
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
-        }
-
         /* ── Payment / Trust Row (desktop only) ── */
         .f-payment-row {
             align-items: center;
@@ -798,22 +726,6 @@
                     </div>
 
                 </div>
-
-                <!-- Newsletter Strip — desktop only -->
-                <div class="d-none d-lg-flex f-newsletter-strip">
-                    <div>
-                        <p class="f-nl-title">
-                            <i class="fa-solid fa-envelope-open-text me-2" style="opacity:0.85;"></i>Stay updated with our latest trips
-                        </p>
-                        <p class="f-nl-sub">New destinations, exclusive deals &amp; travel tips — delivered to your inbox.</p>
-                    </div>
-                    <form class="f-nl-form" onsubmit="return false;">
-                        <input type="email" class="f-nl-input" placeholder="Your email address">
-                        <button type="submit" class="f-nl-btn">Subscribe</button>
-                    </form>
-                </div>
-
-                <hr class="f-divider">
             </div>
         </div>
 
