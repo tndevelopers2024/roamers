@@ -1,9 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/request-guard.php';
+request_guard();
+html_escape_post();
 session_start();
-ini_set('upload_max_filesize', '40000M');
-ini_set('post_max_size', '40000M');
-ini_set('max_input_time', 300000);
-ini_set('max_execution_time', '-1');
 
 require 'PHPMailer/src/Exception.php';
 require 'PHPMailer/src/PHPMailer.php';
@@ -34,27 +33,9 @@ if ($_POST) {
 
 	$data['upload_link'] = '';
 
-	if(isset($_FILES['Resume']) && $_FILES['Resume']['size'] > 0)
-	{
-	
-
-	$uploadfile_name=$_FILES["Resume"]["name"];
-
-	$filename   = uniqid() . "-" . time();
-
-	$extension  = pathinfo( $_FILES["Resume"]["name"], PATHINFO_EXTENSION );
-
-	$filename = $filename.".".$extension;
-
-	$folder="Document";
-
-		if (!is_dir($folder)) {
-			mkdir($folder, 0777, true);
-		}
-
-	move_uploaded_file($_FILES["Resume"]["tmp_name"], $folder."/".$filename);
-
-	$data['upload_link'] = "https://www.roamers.in"."/".$folder."/".$filename;
+	$saved = save_upload('Resume');
+	if ($saved) {
+		$data['upload_link'] = "https://www.roamers.in/Document/" . $saved;
 	}
 
 	

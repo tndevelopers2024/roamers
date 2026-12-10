@@ -631,6 +631,7 @@
   <section class="pb-5 payment-banner">
     <div class="container">
        <form action="ladakh-booking-form1.php" method="POST" autocomplete="off">
+<div style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden" aria-hidden="true"><input type="text" name="hp_website" tabindex="-1" autocomplete="off"></div>
           <div class="row gy-4" id="date-form">
               <div class="col">
                 <div id="container" class="container" style="margin-top:30px;">

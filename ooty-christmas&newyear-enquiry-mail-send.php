@@ -1,4 +1,6 @@
 <?php
+require_once __DIR__ . '/includes/request-guard.php';
+request_guard();
 session_start();
 
 if (isset($_POST['submit'])) {
@@ -15,37 +17,8 @@ if (isset($_POST['submit'])) {
         'message'     => $_POST['message'] ?? ''
     ];
 
-    // 2. YOUR GOOGLE WEBHOOK URL
-    $google_webhook_url = 'https://script.google.com/macros/s/AKfycby3nEnw8ya-450Fm_y_Ynx77TgNPse_g7FaaQyH5dhMZv5-Cf5dQUoLJqb1T7EQ9Ztbpg/exec';
-
-    // 3. --- DUAL STORAGE ACTION ---
-
-    // A. STORE LOCALLY (Excel/CSV Copy)
-    $local_file = 'enquiries_local_copy.csv';
-    $is_new = !file_exists($local_file) || filesize($local_file) == 0;
-    
-    $fp = fopen($local_file, 'a');
-    if ($fp) {
-        if ($is_new) {
-            fputcsv($fp, ['Date', 'Name', 'Email', 'Phone', 'Destination', 'Pax', 'Trip Type', 'Month', 'Message']);
-        }
-        fputcsv($fp, array_merge([$date], array_values($post_data)));
-        fclose($fp);
-    }
-
-    // B. STORE IN GOOGLE SHEETS (Cloud Copy)
-    $ch = curl_init();
-    curl_setopt($ch, CURLOPT_URL, $google_webhook_url);
-    curl_setopt($ch, CURLOPT_POST, 1);
-    curl_setopt($ch, CURLOPT_POSTFIELDS, http_build_query($post_data));
-    curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
-    curl_setopt($ch, CURLOPT_FOLLOWLOCATION, true);
-    curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, false);
-    curl_setopt($ch, CURLOPT_SSL_VERIFYHOST, false);
-    curl_setopt($ch, CURLOPT_USERAGENT, 'RoamersWebsite/1.0');
-    
-    $result = curl_exec($ch);
-    curl_close($ch);
+    require_once __DIR__ . '/includes/enquiry-store.php';
+    save_enquiry($date, $post_data);
 
     // 4. Display Premium Thank You Page
     ?>

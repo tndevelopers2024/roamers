@@ -1,9 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/request-guard.php';
+request_guard();
+html_escape_post();
 session_start();
-ini_set('upload_max_filesize', '40000M');
-ini_set('post_max_size', '40000M');
-ini_set('max_input_time', 300000);
-ini_set('max_execution_time', '-1');
 
 require 'PHPMailer/src/Exception.php';
 require 'PHPMailer/src/PHPMailer.php';

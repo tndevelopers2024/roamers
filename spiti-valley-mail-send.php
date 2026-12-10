@@ -1,4 +1,6 @@
 <?php
+require_once __DIR__ . '/includes/request-guard.php';
+request_guard();
 
 use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\Exception;

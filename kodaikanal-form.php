@@ -318,6 +318,7 @@
         <div class="col-md-8">
           <form enctype="multipart/form-data" class="form" id="booking-form" action="kodaikanal-contact.php"
             method="POST">
+<div style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden" aria-hidden="true"><input type="text" name="hp_website" tabindex="-1" autocomplete="off"></div>
             <h2 class="form-heading">
               Kodaikanal Trek & Camp
             </h2>

@@ -1,3 +1,17 @@
+# Never serve private files
+<FilesMatch "(\.csv$|\.phtml$|(?<!robots)\.txt$|desktop\.ini$|^config\.local.*\.php$)">
+    Require all denied
+</FilesMatch>
+
+# Hide PHP version, no directory listings
+<IfModule mod_headers.c>
+    Header always unset X-Powered-By
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+Options -Indexes
+
 <ifModule mod_rewrite.c>
 
 #Enable Rewrite Engine on 

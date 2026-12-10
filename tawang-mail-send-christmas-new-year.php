@@ -1,4 +1,7 @@
 <?php
+require_once __DIR__ . '/includes/request-guard.php';
+request_guard();
+html_escape_post();
 use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\Exception;
 
@@ -20,28 +23,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $address2 = $_POST['address2'] ?? '';
     $city = $_POST['city'] ?? '';
     $postcode = $_POST['post-code'] ?? '';
-
-    // Log to local CSV backup
-    $local_file = 'enquiries_local_copy.csv';
-    $is_new = !file_exists($local_file) || filesize($local_file) == 0;
-    $fp = fopen($local_file, 'a');
-    if ($fp) {
-        if ($is_new) {
-            fputcsv($fp, ['Date', 'Name', 'Email', 'Phone', 'Destination', 'Pax', 'Trip Type', 'Month', 'Message']);
-        }
-        fputcsv($fp, [
-            date('Y-m-d H:i:s'),
-            $name,
-            $email,
-            $phone,
-            'Tawang with Sangti Valley (Christmas & New Year Special)',
-            $person_count,
-            'Festive Departure (₹24,990/person)',
-            'December',
-            "Pickup: $pickup | Sharing: $sharing | DOB: $dob | Address: $address1, $city"
-        ]);
-        fclose($fp);
-    }
 
     $mail = new PHPMailer(true);
 
