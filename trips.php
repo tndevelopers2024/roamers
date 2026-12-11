@@ -1274,26 +1274,51 @@
       text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
     }
 
-    .event-view {
+    #section4 #event-slider-wrapper .event-card .event-content a.event-view,
+    #section4 #event-slider-wrapper .event-card .event-content a.event-view:link,
+    #section4 #event-slider-wrapper .event-card .event-content a.event-view:visited,
+    #section4 #event-slider-wrapper .event-card .event-content a.event-view:hover,
+    #section4 #event-slider-wrapper .event-card .event-content a.event-view:focus,
+    #section4 #event-slider-wrapper .event-card .event-content a.event-view:active,
+    #section4 #event-slider-wrapper .event-card .event-content .event-view {
       position: absolute;
-      bottom: -20px;
+      top: auto;
+      right: auto;
+      bottom: -19px;
       left: 50%;
       transform: translateX(-50%);
-      background-color: #fff;
-      color: #333 !important;
-      /* Force dark text */
-      border-radius: 18px;
-      text-decoration: none;
-      font-weight: bold;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1) !important;
-      /* Force shadow visibility */
+      margin: 0;
+      width: auto !important;
+      min-width: 0;
+      max-width: calc(100% - 32px);
+      height: auto !important;
+      background-color: #fff !important;
+      color: #4ec0db !important;
+      /* Override .section a / .event-card a color: inherit !important */
+      border: none !important;
+      outline: none !important;
+      border-radius: 50px;
+      text-decoration: none !important;
+      font-weight: 700;
+      line-height: 1.25;
+      white-space: nowrap;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14) !important;
+      /* Restore shadow over .section a box-shadow: none !important */
       font-size: 15px;
       z-index: 10;
-      transition: all 0.3s ease;
-      padding: 8px 18px;
-      display: flex;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, color 0.25s ease;
+      padding: 9px 22px;
+      display: inline-flex;
       align-items: center;
       justify-content: center;
+      background-image: none !important;
+    }
+
+    #section4 #event-slider-wrapper .event-card .event-content a.event-view:hover,
+    #section4 #event-slider-wrapper .event-card .event-content a.event-view:focus {
+      transform: translateX(-50%) translateY(-1px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.16) !important;
     }
 
 
@@ -1310,7 +1335,7 @@
       display: flex;
       justify-content: space-evenly;
       gap: 20px;
-      padding: 20px 0px 30px 0px;
+      padding: 20px 0px 38px 0px;
       overflow-x: auto;
       scroll-snap-type: x mandatory;
       scroll-padding: 15px;
@@ -1401,8 +1426,11 @@
         padding: 0 32px;
       }
 
-      .event-view {
+      #section4 #event-slider-wrapper .event-card .event-content a.event-view,
+      #section4 #event-slider-wrapper .event-card .event-content .event-view {
         bottom: -18px;
+        font-size: 14px;
+        padding: 8px 20px;
       }
     }
 
@@ -1456,12 +1484,13 @@
         font-size: 16px;
       }
 
-      .event-view {
-        width: 110px;
-        height: 36px;
-        font-size: 9px !important;
-        padding: 6px 12px;
-        bottom: -37px;
+      #section4 #event-slider-wrapper .event-card .event-content a.event-view,
+      #section4 #event-slider-wrapper .event-card .event-content .event-view {
+        width: auto !important;
+        height: auto !important;
+        font-size: 13px !important;
+        padding: 8px 18px;
+        bottom: -17px;
       }
 
       .event-slider-arrow {
@@ -1511,11 +1540,12 @@
         font-size: 14px;
       }
 
-      .event-view {
-        width: 100px;
-        height: 32px;
-        font-size: 12px;
-        padding: 5px 10px;
+      #section4 #event-slider-wrapper .event-card .event-content a.event-view,
+      #section4 #event-slider-wrapper .event-card .event-content .event-view {
+        width: auto !important;
+        height: auto !important;
+        font-size: 12px !important;
+        padding: 7px 16px;
         bottom: -16px;
       }
 
@@ -2635,7 +2665,7 @@
                       </div>
                     </div>
                   </div>
-                  <a href="#" class="event-view">Closed</a>
+                  <a href="#" class="event-view">Comming Soon !</a>
                 </div>
               </div>
               <!-- Event Card 2 -->
@@ -2672,7 +2702,7 @@
                       </div>
                     </div>
                   </div>
-                  <a href="events-nov-26.php" class="event-view">Register</a>
+                  <a href="#" class="event-view">Comming Soon !</a>
                 </div>
               </div>
               <!-- Event Card 3  -->
@@ -2708,7 +2738,7 @@
                       </div>
                     </div>
                   </div>
-                  <a href="events-nov-1.php" class="event-view">Register</a>
+                  <a href="#" class="event-view">Comming Soon !</a>
                 </div>
               </div>
             </div>

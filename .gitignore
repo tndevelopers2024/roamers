@@ -1,4 +1,5 @@
 
 # private data and secrets
 config.local.php
+enquiries_local_copy.csv
 .DS_Store
