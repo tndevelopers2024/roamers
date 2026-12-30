@@ -100,6 +100,8 @@ $pathPrefix = isset($pathPrefix) ? $pathPrefix : '';
         } */
 
     .call-btn a {
+        display: inline-block;
+        white-space: nowrap;
         background-color: #fff;
         padding: 7px 15px;
         border-radius: 20px;

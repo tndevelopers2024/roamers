@@ -66,7 +66,7 @@ function save_enquiry(string $date, array $data, ?array $cfg = null): array
     return $status;
 }
 
-function enquiry_send_alert(string $date, array $data, array $status, array $cfg): bool
+function enquiry_send_alert(string $date, array $data, array $status, array $cfg, ?string $subject = null): bool
 {
     if (empty($cfg['mail_user']) || empty($cfg['mail_pass']) || empty($cfg['alert_to'])) {
         return false;
@@ -81,6 +81,7 @@ function enquiry_send_alert(string $date, array $data, array $status, array $cfg
 
     try {
         $m = new PHPMailer\PHPMailer\PHPMailer(true);
+        $m->CharSet    = 'UTF-8';
         $m->isSMTP();
         $m->Host       = $cfg['mail_host'] ?? 'smtp.gmail.com';
         $m->SMTPAuth   = true;
@@ -94,7 +95,7 @@ function enquiry_send_alert(string $date, array $data, array $status, array $cfg
         if (filter_var($data['email'] ?? '', FILTER_VALIDATE_EMAIL)) {
             $m->addReplyTo($data['email'], $data['name'] ?? '');
         }
-        $m->Subject = 'New enquiry: ' . preg_replace('/[\r\n]+/', ' ', $data['destination'] ?? 'Roamers')
+        $m->Subject = $subject ?? 'New enquiry: ' . preg_replace('/[\r\n]+/', ' ', $data['destination'] ?? 'Roamers')
                     . ' - ' . preg_replace('/[\r\n]+/', ' ', $data['name'] ?? '');
 
         $lines = ['Received: ' . $date];

@@ -1,6 +1,4 @@
 <?php
-require_once __DIR__ . '/includes/request-guard.php';
-request_guard();
 
 require_once __DIR__ . '/config.php';
 require_once __DIR__ . '/includes/security.php';

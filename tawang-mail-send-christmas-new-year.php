@@ -1,7 +1,4 @@
 <?php
-require_once __DIR__ . '/includes/request-guard.php';
-request_guard();
-html_escape_post();
 use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\Exception;
 
@@ -23,6 +20,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $address2 = $_POST['address2'] ?? '';
     $city = $_POST['city'] ?? '';
     $postcode = $_POST['post-code'] ?? '';
+
+
 
     $mail = new PHPMailer(true);
 

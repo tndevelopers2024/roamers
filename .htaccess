@@ -3,7 +3,12 @@
     Require all denied
 </FilesMatch>
 
-# Hide PHP version, no directory listings
+<FilesMatch "\.csv$">
+    <IfModule mod_headers.c>
+        Header always set Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
+    </IfModule>
+</FilesMatch>
+
 <IfModule mod_headers.c>
     Header always unset X-Powered-By
     Header always set X-Content-Type-Options "nosniff"
@@ -11,7 +16,6 @@
     Header always set Referrer-Policy "strict-origin-when-cross-origin"
 </IfModule>
 Options -Indexes
-
 <ifModule mod_rewrite.c>
 
 #Enable Rewrite Engine on 

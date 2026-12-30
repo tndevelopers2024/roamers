@@ -1,6 +1,4 @@
 <?php
-require_once __DIR__ . '/includes/request-guard.php';
-request_guard();
 session_start();
 
 if (isset($_POST['submit'])) {
@@ -16,8 +14,21 @@ if (isset($_POST['submit'])) {
         'message'     => $_POST['message'] ?? ''
     ];
 
-    require_once __DIR__ . '/includes/enquiry-store.php';
-    save_enquiry($date, $post_data);
+    $google_webhook_url = 'https://script.google.com/macros/s/AKfycby3nEnw8ya-450Fm_y_Ynx77TgNPse_g7FaaQyH5dhMZv5-Cf5dQUoLJqb1T7EQ9Ztbpg/exec';
+
+
+
+    $ch = curl_init();
+    curl_setopt($ch, CURLOPT_URL, $google_webhook_url);
+    curl_setopt($ch, CURLOPT_POST, 1);
+    curl_setopt($ch, CURLOPT_POSTFIELDS, http_build_query($post_data));
+    curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+    curl_setopt($ch, CURLOPT_FOLLOWLOCATION, true);
+    curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, false);
+    curl_setopt($ch, CURLOPT_SSL_VERIFYHOST, false);
+    curl_setopt($ch, CURLOPT_USERAGENT, 'RoamersWebsite/1.0');
+    $result = curl_exec($ch);
+    curl_close($ch);
     ?>
 <!DOCTYPE html>
 <html lang="en">

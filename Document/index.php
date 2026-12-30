@@ -82,9 +82,7 @@ that bring travelers together. Explore destinations, meet people, and make memor
         "price": "99.99",
         "itemCondition": "http://schema.org/NewCondition",
         "availability": "http://schema.org/InStock"
-      },
-      
-      ]
+      }
     }
   </script>
   <script type="application/ld+json">
